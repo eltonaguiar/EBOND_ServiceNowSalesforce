@@ -7,6 +7,8 @@ permalink: /
 
 <p class="hero">Bond a free ServiceNow instance to a free Salesforce org</p>
 
+A progressive hands-on lab that takes you from two empty free accounts toward an **Incident ⇄ Case** proof of concept. The intended capstone is: create a Case in Salesforce, see a linked Incident in ServiceNow, then send ServiceNow-owned updates back to the Case. The core path needs no paid IntegrationHub license or middleware; the capstone remains live-validation pending while final-v6 findings are resolved.
+
 <div class="note">
 <span class="label">Prerequisite</span>
 <p>Read the integration background first. Start at the <a href="https://eltonaguiar.github.io/ServiceNow_Learning_TSOM-_CSM_FSM_SalesCRM_HAM_ITSM/#available-guides-1">module guides</a>, then the <a href="https://eltonaguiar.github.io/ServiceNow_Learning_TSOM-_CSM_FSM_SalesCRM_HAM_ITSM/docs/cross-cutting/#integrations">Cross-Cutting Integrations</a> page. This lab is the hands-on version of that page. Paid middleware such as Boomi is covered separately in the <a href="https://eltonaguiar.github.io/ServiceNow_Learning_TSOM-_CSM_FSM_SalesCRM_HAM_ITSM/docs/modules/other/other-guide/#1-boomi-dell-boomi--atomsphere--enterprise-ipaas">Other guide</a>. You do not need Boomi for this lab.</p>
@@ -39,8 +41,6 @@ permalink: /
 </ul>
 <p>My Domain is in. Still worth adding: the permission set that grants External Credential Principal Access, the Incident columns <code>u_ebond_sf_case_id</code> and <code>u_sync_source</code>, and <code>syslog.list</code> filtered to EBOND showing one write rather than a loop.</p>
 </div>
-
-A hands-on lab that takes you from two empty free accounts to a working **Incident ⇄ Case** proof of concept. You create a Case in Salesforce and an Incident appears in ServiceNow. You change the Incident and the Case updates. No paid Integration Hub license. No middleware.
 
 <nav class="toc" aria-label="Contents">
   <div>
