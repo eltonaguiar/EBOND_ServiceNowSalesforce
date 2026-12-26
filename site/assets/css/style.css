@@ -40,6 +40,24 @@ a { color:var(--accent); }
 code { background:var(--code); padding:.12em .35em; border-radius:4px; font-size:.9em; }
 pre { background:var(--pre-bg); color:var(--pre-ink); padding:1rem 1.1rem; border-radius:8px; overflow-x:auto; font-size:.86rem; line-height:1.5; }
 pre code { background:none; padding:0; color:inherit; }
+
+/* Rouge syntax highlighting.
+   NOTE: pre background is dark in BOTH themes (--pre-bg), so this one palette is used
+   everywhere. Do not use GitHub-light colours here; dark blue strings vanish on #0f1720. */
+.highlight .c, .highlight .c1, .highlight .cm, .highlight .cs { color:#9aa7b4; font-style:italic; } /* comments: grey italic */
+.highlight .k, .highlight .kc, .highlight .kd, .highlight .kn, .highlight .kp, .highlight .kr, .highlight .kt { color:#ff8a80; } /* keywords: coral */
+.highlight .s, .highlight .s1, .highlight .s2, .highlight .sx, .highlight .sb, .highlight .sc { color:#a5d6ff; } /* strings: light blue */
+.highlight .mi, .highlight .mf, .highlight .mh, .highlight .mo { color:#79c0ff; } /* numbers */
+.highlight .nf, .highlight .na, .highlight .nb, .highlight .nx { color:#d2a8ff; } /* functions, attributes, names */
+.highlight .o, .highlight .ow { color:#ff8a80; } /* operators */
+.highlight .nt { color:#7ee787; } /* html tags */
+.highlight .err { color:#ffa198; }
+
+/* Keep code blocks inside table cells: scroll the block, never the page */
+td pre, td .highlight pre { max-width:100%; overflow-x:auto; }
+td .highlight, td details { max-width:100%; }
+td { overflow-wrap:anywhere; }
+
 table { width:100%; border-collapse:collapse; margin:1rem 0; font-size:.94rem; }
 th, td { text-align:left; padding:.5rem .6rem; border-bottom:1px solid var(--line); vertical-align:top; }
 th { color:var(--muted); font-weight:600; font-size:.84rem; text-transform:uppercase; letter-spacing:.03em; }
@@ -82,3 +100,10 @@ details.glossary[open] summary { margin-bottom:.4rem; }
 @media (min-width:34rem) { .toc-labs { columns:2; } }
 @media (min-width:52rem) { .toc-labs { columns:3; } }
 .toc-labs b { display:inline-block; min-width:1.5rem; color:var(--muted); font-weight:600; font-variant-numeric:tabular-nums; }
+
+.req { display:inline-block; margin-left:.4rem; padding:.08rem .45rem; border:1px solid var(--line); border-radius:999px; background:var(--code); color:var(--muted); font-size:.72rem; font-weight:600; letter-spacing:.03em; vertical-align:middle; white-space:nowrap; }
+
+details.note summary { cursor:pointer; font-weight:600; margin-bottom:.35rem; }
+details.note summary em { font-weight:400; color:var(--muted); font-size:.85rem; }
+
+.unavailable { color:#c0392b; font-weight:600; }
