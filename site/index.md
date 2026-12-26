@@ -9,6 +9,39 @@ permalink: /
 
 A progressive hands-on lab that takes you from two empty free accounts toward an **Incident ⇄ Case** proof of concept. The intended capstone is: create a Case in Salesforce, see a linked Incident in ServiceNow, then send ServiceNow-owned updates back to the Case. The core path needs no paid IntegrationHub license or middleware; the capstone remains live-validation pending while final-v6 findings are resolved.
 
+<div class="note">
+<span class="label">Prerequisite</span>
+<p>Read the integration background first. Start at the <a href="https://eltonaguiar.github.io/ServiceNow_Learning_TSOM-_CSM_FSM_SalesCRM_HAM_ITSM/#available-guides-1">module guides</a>, then the <a href="https://eltonaguiar.github.io/ServiceNow_Learning_TSOM-_CSM_FSM_SalesCRM_HAM_ITSM/docs/cross-cutting/#integrations">Cross-Cutting Integrations</a> page. This lab is the hands-on version of that page. Paid middleware such as Boomi is covered separately in the <a href="https://eltonaguiar.github.io/ServiceNow_Learning_TSOM-_CSM_FSM_SalesCRM_HAM_ITSM/docs/modules/other/other-guide/#1-boomi-dell-boomi--atomsphere--enterprise-ipaas">Other guide</a>. You do not need Boomi for this lab.</p>
+</div>
+
+<section class="all-labs" id="all-labs">
+  <h2>All labs</h2>
+  <p>Every lab is a page on this site. Use this list if you get lost.</p>
+  <ol>
+    <li><a href="{{ '/labs/00-instances/' | relative_url }}">Lab 0 — Free instances</a></li>
+    <li><a href="{{ '/labs/01-table-api/' | relative_url }}">Lab 1 — Table API</a></li>
+    <li><a href="{{ '/labs/02-salesforce-to-snow/' | relative_url }}">Lab 2 — Salesforce to ServiceNow</a></li>
+    <li><a href="{{ '/labs/03-snow-to-salesforce/' | relative_url }}">Lab 3 — ServiceNow to Salesforce</a></li>
+    <li><a href="{{ '/labs/04-ownership/' | relative_url }}">Lab 4 — Ownership and loops</a></li>
+    <li><a href="{{ '/labs/05-troubleshooting/' | relative_url }}">Lab 5 — Troubleshooting</a></li>
+  </ol>
+  <p>Also: <a href="{{ '/primer/' | relative_url }}">Primer</a> · <a href="{{ '/methods/' | relative_url }}">Methods</a> · <a href="{{ '/labs/' | relative_url }}">All labs page</a></p>
+</section>
+
+<div class="warn" id="screenshots">
+<span class="label">Screenshots still needed</span>
+<p>Drop captures in <a href="https://github.com/eltonaguiar/EBOND_ServiceNowSalesforce_RUN/blob/main/README.MD">EBOND_ServiceNowSalesforce_RUN</a>. Same filename as the placeholder. Cover passwords, tokens, and consumer secrets before you commit.</p>
+<p>Lab 0 is in. Still needed:</p>
+<ul>
+<li>Lab 1 — REST API Explorer 201, and the Incident list with that INC number.</li>
+<li>Lab 2 — the three Case fields, Named Credential <code>EBOND_ServiceNow</code> with no secret in frame, and the Case next to the linked Incident.</li>
+<li>Lab 3 — External Client App with the secret covered, REST Message test HTTP 200, and the Case after one Incident update.</li>
+<li>Lab 4 — a screen that shows Salesforce owns the title and ServiceNow owns state.</li>
+<li>Lab 5 — optional. One real failure and the screen after the fix.</li>
+</ul>
+<p>My Domain is in. Still worth adding: the permission set that grants External Credential Principal Access, the Incident columns <code>u_ebond_sf_case_id</code> and <code>u_sync_source</code>, and <code>syslog.list</code> filtered to EBOND showing one write rather than a loop.</p>
+</div>
+
 <nav class="toc" aria-label="Contents">
   <div>
     <p class="toc-title">On this page</p>
